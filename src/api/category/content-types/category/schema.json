@@ -26,6 +26,16 @@
     },
     "description": {
       "type": "text"
+    },
+    "categoryImage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
     }
   }
 }
